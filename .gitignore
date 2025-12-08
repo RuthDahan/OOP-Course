@@ -1,0 +1,8 @@
+
+.vs/
+*.vsidx
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+
