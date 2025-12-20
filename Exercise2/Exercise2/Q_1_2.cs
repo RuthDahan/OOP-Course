@@ -34,7 +34,6 @@ namespace Exercise2
             // הקוד של שאלה 2
             long array_size = 1_000_000_000;
             long[] a = new long[array_size];
-            long[] a = new long[array_size];
             Random rand = new Random();
             long iterations = 10_000_000;
 
