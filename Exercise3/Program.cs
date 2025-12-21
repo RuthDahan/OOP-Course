@@ -10,6 +10,15 @@ namespace Exercise3
     {
         static void Main(string[] args)
         {
+            //1
+            //Q1.Run();
+
+
+
+
+            
+            Console.WriteLine("\nPress any key to exit...");
+            Console.ReadKey();
         }
     }
 }
